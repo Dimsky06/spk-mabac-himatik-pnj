@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "847197047741",
+    "firebase_url": "https://himatik-mobile-default-rtdb.firebaseio.com",
+    "project_id": "himatik-mobile",
+    "storage_bucket": "himatik-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847197047741:android:7fbe11d77000227e73e0d4",
+        "android_client_info": {
+          "package_name": "com.example.mabac_himatik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzZ_4Ttugj88FU47Iqbs8cZfxgEsnUIyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
